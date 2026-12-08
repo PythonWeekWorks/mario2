@@ -50,7 +50,7 @@ Re-prompt the user, again and again as needed, if their input is not correct.
 Test your program from the exercise folder with:
 
 ```bash
-python test_mario2.py
+python check_mario2.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
